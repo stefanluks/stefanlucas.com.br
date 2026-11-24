@@ -25,7 +25,7 @@
     {
       "id": 1,
       "nome": "Boas Práticas de Manutenção em Sistemas de Ar Condicionado do Tipo Spl - 32H",
-      "imagem": "https://stefanlucas.com.br/worldskills/images/refrigeracao.png",
+      "imagem": "https://stefanlucas.com.br/worldskills/imagens/refrigeracao.png",
       "pre_requisitos": [
         "Ensino fundamental completo",
         "Idade mínima: 18 anos",
@@ -43,7 +43,7 @@
     {
       "id": 2,
       "nome": "Informática Básica - 60h",
-      "imagem": "https://stefanlucas.com.br/worldskills/ti.png",
+      "imagem": "https://stefanlucas.com.br/worldskills/imagens/ti.png",
       "pre_requisitos": [
         "Idade mínima: a partir de 14 anos",
         "Escolaridade mínima: Ensino Fundamental I Completo"
@@ -60,7 +60,7 @@
     {
       "id": 3,
       "nome": "Aperfeiçoamento em Ferramentas de Gestão com Aplicação à Inteligência - 20H",
-      "imagem": "https://stefanlucas.com.br/worldskills/images/gestao.png",
+      "imagem": "https://stefanlucas.com.br/worldskills/imagens/gestao.png",
       "pre_requisitos": [
         "Idade mínima: 16 anos",
         "Ensino fundamental completo",
@@ -80,7 +80,7 @@
     {
       "id": 4,
       "nome": "Fabricação de Boneca em Tecido - 60H",
-      "imagem": "https://stefanlucas.com.br/worldskills/images/costura.png",
+      "imagem": "https://stefanlucas.com.br/worldskills/imagens/costura.png",
       "pre_requisitos": [
         "Idade mínima: 14 anos",
         "Escolaridade mínima: Ensino Fundamental incompleto",
@@ -100,7 +100,7 @@
     {
       "id": 5,
       "nome": "Técnico em Cibersegurança - 1200h",
-      "imagem": "https://stefanlucas.com.br/worldskills/ti.png",
+      "imagem": "https://stefanlucas.com.br/worldskills/imagens/ti.png",
       "pre_requisitos": [
         "Ter concluído o Ensino Médio ou comprovar estar regularmente matriculado em 2027 no 2º ou 3º ano do Ensino Médio",
         "Certidão de Nascimento ou Casamento",
@@ -121,7 +121,7 @@
     {
       "id": 6,
       "nome": "Técnico em Desenvolvimento de Sistemas - 1200h",
-      "imagem": "https://stefanlucas.com.br/worldskills/ti.png",
+      "imagem": "https://stefanlucas.com.br/worldskills/imagens/ti.png",
       "pre_requisitos": [
         "Ter concluído o Ensino Médio ou comprovar estar regularmente matriculado em 2027 no 2º ou 3º ano do Ensino Médio",
         "Certidão de Nascimento ou Casamento",
@@ -142,7 +142,7 @@
     {
       "id": 7,
       "nome": "Técnico em Logística",
-      "imagem": "https://stefanlucas.com.br/worldskills/logistica.png",
+      "imagem": "https://stefanlucas.com.br/worldskills/imagens/logistica.png",
       "pre_requisitos": [
         "Ter concluído o Ensino Médio ou comprovar estar regularmente matriculado em 2027 no 2º ou 3º ano do Ensino Médio",
         "Certidão de Nascimento ou Casamento",
@@ -163,7 +163,7 @@
     {
       "id": 8,
       "nome": "Técnico em Refrigeração e Climatização",
-      "imagem": "https://stefanlucas.com.br/worldskills/refrigeracao.png",
+      "imagem": "https://stefanlucas.com.br/worldskills/imagens/refrigeracao.png",
       "pre_requisitos": [
         "Ter concluído o Ensino Médio ou comprovar estar regularmente matriculado em 2027 no 2º ou 3º ano do Ensino Médio",
         "Certidão de Nascimento ou Casamento",
