@@ -1,0 +1,70 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Entenda como funciona a mala direta e baixe os arquivos da atividade prática." />
+    <title>Mala Direta | Aplicativos de IASE</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .conteudo { max-width: 850px; padding: 48px 0 64px; }
+      .painel { background: #fff; border: 1px solid #dbe3ed; border-radius: 16px; padding: clamp(24px, 5vw, 42px); margin-bottom: 24px; }
+      .painel h2 { color: #1f2937; margin-bottom: 14px; }
+      .painel p, .painel li { color: #475569; line-height: 1.7; }
+      .painel ul { padding-left: 22px; margin: 12px 0 0; }
+      .downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+      .download { display: block; padding: 22px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; color: #1d4ed8; font-weight: 700; }
+      .download:hover { background: #dbeafe; }
+      .download span { display: block; color: #475569; font-size: 14px; font-weight: 400; margin-top: 7px; }
+      .voltar { display: inline-block; color: #2563eb; margin-bottom: 22px; }
+      .campos { font-family: monospace; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <header class="topo">
+      <div class="container">
+        <h1>Mala Direta</h1>
+        <p>Informática Aplicada em Software de Escritório</p>
+      </div>
+    </header>
+    <main class="container conteudo">
+      <a class="voltar" href="index.html">← Voltar aos aplicativos</a>
+      <section class="painel">
+        <h2>O que é mala direta?</h2>
+        <p>
+          Mala direta é um recurso do Word ou do LibreOffice Writer que combina
+          um documento modelo com uma lista de dados. O texto continua igual,
+          mas campos como nome, e-mail e cupom são preenchidos automaticamente
+          para cada pessoa da lista. Assim, é possível criar várias mensagens
+          personalizadas de uma só vez.
+        </p>
+      </section>
+      <section class="painel">
+        <h2>Atividade: promoção da loja de tintas</h2>
+        <p>
+          Use o modelo de divulgação da loja fictícia Casa da Cor e a lista de
+          clientes. Cada cliente tem um cupom exclusivo. Os campos da mala
+          direta são <span class="campos">Nome</span>,
+          <span class="campos">Email</span> e <span class="campos">Cupom</span>.
+        </p>
+        <ul>
+          <li>Baixe os dois arquivos abaixo.</li>
+          <li>Abra o DOCX e inicie a mala direta usando a CSV como lista de destinatários.</li>
+          <li>Associe os campos e gere as mensagens personalizadas para todos os clientes.</li>
+        </ul>
+      </section>
+      <section class="downloads" aria-label="Arquivos para download">
+        <a class="download" href="./modelo_mala_direta_tintas.docx" download>
+          Baixar modelo de mala direta (DOCX)
+          <span>Documento da promoção com campos para personalizar.</span>
+        </a>
+        <a class="download" href="./clientes_promocao_tintas.csv" download>
+          Baixar lista de clientes (CSV)
+          <span>10 clientes fictícios com e-mail e cupom individual.</span>
+        </a>
+      </section>
+    </main>
+    <footer>Aplicativos de IASE</footer>
+  </body>
+</html>
